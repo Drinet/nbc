@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Betting Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      background: #f5f5f5;
+    }
+    .match-header {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .market {
+      background: white;
+      padding: 15px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .market-title {
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #333;
+    }
+    .odds-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .odd-button {
+      flex: 1;
+      background: #22c55e;
+      color: white;
+      padding: 15px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .odd-button:hover {
+      background: #16a34a;
+    }
+    .bet-name {
+      font-size: 12px;
+      margin-bottom: 5px;
+    }
+    .odds-value {
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="match-header">
+    <h1>Test Match - Team A vs Team B</h1>
+    <p>Esports | League of Legends | February 11, 2026</p>
+  </div>
+
+  <div class="market">
+    <div class="market-title">Match Winner</div>
+    <div class="odds-row">
+      <button class="odd-button">
+        <span class="bet-name">Team A</span>
+        <span class="odds-value">1.68</span>
+      </button>
+      <button class="odd-button">
+        <span class="bet-name">Team B</span>
+        <span class="odds-value">2.15</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="market">
+    <div class="market-title">Total Kills (Odd/Even)</div>
+    <div class="odds-row">
+      <button class="odd-button">
+        <span class="bet-name">Odd</span>
+        <span class="odds-value">1.84</span>
+      </button>
+      <button class="odd-button">
+        <span class="bet-name">Even</span>
+        <span class="odds-value">1.95</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="market">
+    <div class="market-title">Total Kills</div>
+    <div class="odds-row">
+      <button class="odd-button">
+        <span class="bet-name">Over 30.5</span>
+        <span class="odds-value">1.79</span>
+      </button>
+      <button class="odd-button">
+        <span class="bet-name">Under 30.5</span>
+        <span class="odds-value">1.92</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="market">
+    <div class="market-title">Total Minutes</div>
+    <div class="odds-row">
+      <button class="odd-button">
+        <span class="bet-name">Over 34.5</span>
+        <span class="odds-value">1.94</span>
+      </button>
+      <button class="odd-button">
+        <span class="bet-name">Under 34.5</span>
+        <span class="odds-value">1.77</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="market">
+    <div class="market-title">Team Kills Handicap</div>
+    <div class="odds-row">
+      <button class="odd-button">
+        <span class="bet-name">Team A -4.5</span>
+        <span class="odds-value">1.83</span>
+      </button>
+      <button class="odd-button">
+        <span class="bet-name">Team B +4.5</span>
+        <span class="odds-value">1.87</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="market">
+    <div class="market-title">First Blood</div>
+    <div class="odds-row">
+      <button class="odd-button">
+        <span class="bet-name">Team A</span>
+        <span class="odds-value">1.71</span>
+      </button>
+      <button class="odd-button">
+        <span class="bet-name">Team B</span>
+        <span class="odds-value">2.05</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="market">
+    <div class="market-title">Total Dragons</div>
+    <div class="odds-row">
+      <button class="odd-button">
+        <span class="bet-name">Over 3.5</span>
+        <span class="odds-value">1.88</span>
+      </button>
+      <button class="odd-button">
+        <span class="bet-name">Under 3.5</span>
+        <span class="odds-value">1.82</span>
+      </button>
+    </div>
+  </div>
+
+  <p style="margin-top: 30px; text-align: center; color: #666;">
+    This is a test page. Open the extension and click "Extract Odds" to see it in action!
+  </p>
+</body>
+</html>
